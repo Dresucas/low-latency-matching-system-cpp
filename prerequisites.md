@@ -50,3 +50,7 @@ this is not feasible in case of a codebase with a lot of files. thus we use the 
 ![alt text](image-1.png)<br>
 example of a complex Make File<br>
 ![alt text](image-2.png)
+
+## The C in CMake stands for Cross-Platform
+
+![alt text](image-3.png)
