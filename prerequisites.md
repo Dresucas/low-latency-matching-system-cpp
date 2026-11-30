@@ -23,7 +23,7 @@ assuming knowledge of C++ syntax and basics is known.
 
 ---
 
-# 1.1 CMake
+# 1.1 CMake and Ninja System
 
 to compile a single C file, we use the <b>gcc compiler</b> via the cmd: <br>
 
@@ -54,3 +54,26 @@ example of a complex Make File<br>
 ## The C in CMake stands for Cross-Platform
 
 ![alt text](image-3.png)
+
+![alt text](image-4.png)
+
+- now, CMake uses a thing called Out of Scope Build.
+- traditionally makefiles are placed in the same directory as the source code.
+- but CMake is different since the Makefile is generated in a different directory.
+- The CMakeLists.txt file is in the source directory. The other automatically generated build files are not so that the source directory is not overwhelmed.
+
+---
+
+## Example of a CMakeLists.txt file:
+
+### `cmake_minimum_required(VERSION x)`
+
+### `project (name)`
+
+### `add_executable(name source1.c source2.c source3.c ... )`
+
+![alt text](image-5.png)
+
+## Notes on Ninja
+
+![alt text](image-6.png)
